@@ -1,4 +1,6 @@
 # AI GuardRail 🛡️
+<img width="1892" height="977" alt="image" src="https://github.com/user-attachments/assets/09a74b73-0f52-40af-8a1f-434a232de9a2" />
+
 > **A Production-Ready LLM Security Proxy** — middleware that sits between your client applications and any downstream LLM API, defending against prompt injections, jailbreaks, and PII leakage.
 
 ---
